@@ -1,0 +1,57 @@
+body{
+    background-color: rgb(227, 112, 70);
+}
+
+.head{
+    color: darkblue;
+}
+
+#bglime{
+    background-color: lime;
+}
+
+#bglime span:first-child{
+    color: red;
+}
+
+p{
+    color: white;
+}
+
+#para{
+    color: rgb(14, 119, 14);
+}
+
+#para1 span{
+    color: black;
+    font-size: 22px;
+}
+
+ul{
+    color: white;
+}
+
+a{
+    color: blue;
+}
+
+ul li:first-child a{
+    background-color: rgb(233, 233, 42);
+}
+
+ul li:last-child a{
+    background-color: rgb(101, 101, 191);
+}
+
+ol li:nth-child(2){
+    color: blue
+}
+
+ol li:nth-child(3){
+    color: rgb(228, 8, 8)
+}
+
+body{
+    border:5px solid black;
+    padding: 5px;
+}
