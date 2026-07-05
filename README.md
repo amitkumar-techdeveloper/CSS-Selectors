@@ -1,2 +1,2 @@
 # CSS-Selectors
-The basics of CSS selectors and styling
+A beginner friendly practice project created to understand the basics of CSS selectors and styling
